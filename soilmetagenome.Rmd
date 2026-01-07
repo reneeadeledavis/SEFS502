@@ -1,0 +1,27 @@
+---
+title: "Soil Metagenome Project Overview"
+author: "Renee Davis"
+output: html_document
+---
+
+# Introduction
+46 pot greenhouse study...
+Research questions
+Hypotheses
+
+A pipeline for searching for nif genes was established: https://rpubs.com/reneedavis/1311624
+
+# Methods
+## Greenhouse Trial and Collection
+
+## Metagenome Sequencing
+The DNA was extracted with Qiagen DNAEasy PowerSoil kits. Shotgun metagenome sequencing was provided by Azenta Life Sciences (GENEWIZ).
+
+## Computational Methods
+Raw data was uploaded to kBase (Arkin et al., 2018). The reads were trimmed with Trimmomatic (v0.39). They were assembled with with MEGAHIT )v1.2.9) and their quality evaluated by QUAST.
+
+## Taxonomic Profiling
+
+# References
+
+Arkin AP, Cottingham RW, Henry CS, Harris NL, Stevens RL, Maslov S, et al. KBase: The United States Department of Energy Systems Biology Knowledgebase. Nature Biotechnology. 2018;36: 566. doi: 10.1038/nbt.4163
